@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>YouTube Focus Mode</title>
+
+    <link rel="stylesheet" href="css/popup.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- HEADER -->
+      <header>
+        <div class="logo">▶</div>
+
+        <div>
+          <h2>YouTube Focus</h2>
+          <p>Study without distractions</p>
+        </div>
+      </header>
+
+      <!-- STUDY MODE -->
+      <section class="mode-card">
+        <div class="mode-info">
+          <div>
+            <h3>Study Mode</h3>
+            <p id="modeStatus">Checking...</p>
+          </div>
+
+          <span id="modeIcon">○</span>
+        </div>
+
+        <button id="toggleButton" disabled>Loading...</button>
+      </section>
+
+      <!-- SETTINGS BUTTON -->
+      <button id="settingsButton">⚙ Open Settings</button>
+
+      <!-- STUDY TIMER -->
+      <section class="timer-card">
+        <div class="timer-heading">
+          <h3>Study Session</h3>
+          <span id="timerStatus">Not started</span>
+        </div>
+
+        <h1 id="timerDisplay">00:00:00</h1>
+
+        <button id="timerButton" disabled>Start Session</button>
+
+        <p class="timer-note">Your study time is saved automatically.</p>
+      </section>
+
+      <!-- DAILY GOAL -->
+      <section class="goal-card">
+        <h3>Daily Study Goal</h3>
+
+        <div class="goal-input">
+          <input type="number" id="goalInput" min="1" max="1440" value="60" />
+
+          <span>minutes</span>
+
+          <button id="saveGoalButton">Save</button>
+        </div>
+
+        <div class="progress-info">
+          <span id="progressText">0 / 60 min</span>
+          <span id="progressPercent">0%</span>
+        </div>
+
+        <div class="progress-track">
+          <div id="progressBar"></div>
+        </div>
+      </section>
+
+      <footer>YouTube Focus Mode · Version 1.0</footer>
+    </div>
+
+    <script src="js/popup.js"></script>
+  </body>
+</html>

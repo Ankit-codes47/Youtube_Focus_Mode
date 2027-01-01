@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>YouTube Focus Settings</title>
+
+  <link rel="stylesheet" href="css/options.css">
+</head>
+
+<body>
+
+  <main class="settings-container">
+
+    <header>
+      <div class="logo">▶</div>
+
+      <div>
+        <h1>YouTube Focus Mode</h1>
+        <p>Customize your distraction-free experience.</p>
+      </div>
+    </header>
+
+    <section class="settings-card">
+
+      <h2>Distraction Settings</h2>
+
+      <p class="description">
+        Choose which YouTube elements should be hidden
+        while Study Mode is active.
+      </p>
+
+      <div class="setting-row">
+        <div>
+          <h3>Hide YouTube Shorts</h3>
+          <p>Hide Shorts navigation and shelves.</p>
+        </div>
+
+        <label class="switch">
+          <input type="checkbox" id="hideShorts">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="setting-row">
+        <div>
+          <h3>Hide Home Feed</h3>
+          <p>Hide recommended videos on the homepage.</p>
+        </div>
+
+        <label class="switch">
+          <input type="checkbox" id="hideHomeFeed">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="setting-row">
+        <div>
+          <h3>Hide Suggested Videos</h3>
+          <p>Hide recommendations beside the video player.</p>
+        </div>
+
+        <label class="switch">
+          <input type="checkbox" id="hideSuggestions">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="actions">
+        <button id="saveButton">Save Settings</button>
+        <span id="saveStatus"></span>
+      </div>
+
+    </section>
+
+    <footer>
+      YouTube Focus Mode · Version 1.0
+    </footer>
+
+  </main>
+
+  <script src="js/options.js"></script>
+
+</body>
+</html>

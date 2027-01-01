@@ -1,0 +1,173 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f8f8f8;
+  color: #212121;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.settings-container {
+  max-width: 750px;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+  display: grid;
+  place-items: center;
+  background: #ff0033;
+  color: white;
+  border-radius: 12px;
+  font-size: 23px;
+}
+
+header h1 {
+  font-size: 23px;
+}
+
+header p {
+  color: #777;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.settings-card {
+  background: white;
+  border: 1px solid #eee;
+  padding: 25px;
+  border-radius: 14px;
+}
+
+.settings-card h2 {
+  font-size: 19px;
+}
+
+.description {
+  color: #777;
+  font-size: 13px;
+  line-height: 1.5;
+  margin-top: 9px;
+}
+
+.setting-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 22px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.setting-row h3 {
+  font-size: 14px;
+}
+
+.setting-row p {
+  color: #777;
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+/* Toggle switch */
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 48px;
+  height: 26px;
+  flex-shrink: 0;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  inset: 0;
+  cursor: pointer;
+  background: #ccc;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.slider::before {
+  content: "";
+  position: absolute;
+  height: 20px;
+  width: 20px;
+  left: 3px;
+  bottom: 3px;
+  background: white;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.switch input:checked + .slider {
+  background: #ff0033;
+}
+
+.switch input:checked + .slider::before {
+  transform: translateX(22px);
+}
+
+.actions {
+  margin-top: 25px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+#saveButton {
+  background: #ff0033;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 22px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#saveButton:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+#saveStatus {
+  font-size: 12px;
+  color: #247a43;
+}
+
+footer {
+  color: #999;
+  text-align: center;
+  margin-top: 25px;
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .settings-container {
+    margin: 20px auto;
+  }
+
+  .settings-card {
+    padding: 18px;
+  }
+}
